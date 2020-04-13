@@ -1,1 +1,1 @@
-Since I first got into coding, this has been my end goal. This project uses a genetic algorithm on neural networks to train them to be better at playing chess. It is currently in active development and is currently being debugged.
+Since I first got into coding, this has been my end goal. This project uses a genetic algorithm on neural networks to train them to be better at playing chess. It is in active development and is currently being debugged.
